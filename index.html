@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="MBR Convention is a refined venue for weddings, receptions, corporate events and celebrations." />
+  <title>MBR Convention | Celebrate Extraordinary</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav-wrap" id="top">
+    <a class="brand" href="#top" aria-label="MBR Convention home">
+      <span class="brand-mark">MBR</span>
+      <span class="brand-name">CONVENTION</span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#spaces">Spaces</a>
+      <a href="#experience">Experience</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="nav-cta" href="#contact">Plan an Event</a>
+    <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-image" role="img" aria-label="Elegant decorated convention hall"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Where moments become legacy</p>
+        <h1>Celebrate<br><em>extraordinary.</em></h1>
+        <div class="hero-actions">
+          <a class="button button-light" href="#spaces">Explore Spaces</a>
+          <a class="text-link" href="#gallery">View Gallery <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#intro" aria-label="Scroll to introduction">
+        <span>Discover</span><i></i>
+      </a>
+    </section>
+
+    <section class="intro" id="intro">
+      <p class="section-kicker">The MBR Experience</p>
+      <div class="intro-copy">
+        <h2>Made for celebrations<br>that <em>stay with you.</em></h2>
+        <p>From intimate gatherings to grand celebrations, MBR Convention brings thoughtful design, gracious service and effortless planning together under one beautiful roof.</p>
+      </div>
+    </section>
+
+    <section class="spaces" id="spaces">
+      <article class="space-card space-card-large">
+        <div class="space-photo wedding-photo"></div>
+        <div class="space-info">
+          <p class="number">01</p>
+          <div>
+            <p class="card-kicker">Signature Hall</p>
+            <h3>Weddings & Receptions</h3>
+          </div>
+          <a href="#contact" aria-label="Enquire about weddings and receptions">↗</a>
+        </div>
+      </article>
+      <article class="space-card">
+        <div class="space-photo corporate-photo"></div>
+        <div class="space-info">
+          <p class="number">02</p>
+          <div>
+            <p class="card-kicker">Boardroom to Ballroom</p>
+            <h3>Corporate Events</h3>
+          </div>
+          <a href="#contact" aria-label="Enquire about corporate events">↗</a>
+        </div>
+      </article>
+      <article class="space-card">
+        <div class="space-photo celebration-photo"></div>
+        <div class="space-info">
+          <p class="number">03</p>
+          <div>
+            <p class="card-kicker">Personal & Social</p>
+            <h3>Celebrations</h3>
+          </div>
+          <a href="#contact" aria-label="Enquire about social celebrations">↗</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="experience" id="experience">
+      <div class="experience-copy">
+        <p class="section-kicker">Designed Around You</p>
+        <h2>Every detail.<br><em>Deliberately considered.</em></h2>
+        <div class="feature-list">
+          <div class="feature">
+            <span>01</span>
+            <div><h3>Beautifully Flexible</h3><p>Versatile spaces shaped around your occasion, guest count and vision.</p></div>
+          </div>
+          <div class="feature">
+            <span>02</span>
+            <div><h3>Gracious Hospitality</h3><p>A dedicated team that makes planning feel calm, clear and personal.</p></div>
+          </div>
+          <div class="feature">
+            <span>03</span>
+            <div><h3>Exceptional Cuisine</h3><p>Thoughtful menus and polished service, designed to leave a lasting impression.</p></div>
+          </div>
+        </div>
+      </div>
+      <div class="experience-image" role="img" aria-label="Elegant dining setup"></div>
+    </section>
+
+    <section class="gallery" id="gallery">
+      <div class="gallery-heading">
+        <p class="section-kicker">In the Moment</p>
+        <h2>A glimpse of <em>what's possible.</em></h2>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item gallery-tall"></div>
+        <div class="gallery-item gallery-wide"></div>
+        <div class="gallery-item gallery-small gallery-small-top"></div>
+        <div class="gallery-item gallery-small gallery-small-bottom"></div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="contact-heading">
+        <p class="section-kicker">Begin Your Celebration</p>
+        <h2>Let’s create<br><em>something memorable.</em></h2>
+      </div>
+      <form class="enquiry-form" id="enquiry-form">
+        <label>
+          <span>Your Name</span>
+          <input type="text" name="name" placeholder="Full name" required />
+        </label>
+        <label>
+          <span>Email Address</span>
+          <input type="email" name="email" placeholder="you@example.com" required />
+        </label>
+        <label>
+          <span>Phone Number</span>
+          <input type="tel" name="phone" placeholder="+91" />
+        </label>
+        <label>
+          <span>Type of Event</span>
+          <select name="event" required>
+            <option value="">Select an option</option>
+            <option>Wedding / Reception</option>
+            <option>Corporate Event</option>
+            <option>Social Celebration</option>
+            <option>Other</option>
+          </select>
+        </label>
+        <label class="full-width">
+          <span>Tell us about your event</span>
+          <textarea name="message" rows="3" placeholder="Date, guest count or any details..."></textarea>
+        </label>
+        <button class="button button-dark" type="submit">Send Enquiry <span>↗</span></button>
+        <p class="form-status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#top">
+      <span class="brand-mark">MBR</span>
+      <span class="brand-name">CONVENTION</span>
+    </a>
+    <div class="footer-info">
+      <p>Celebrations, beautifully hosted.</p>
+      <p>Hyderabad, Telangana</p>
+    </div>
+    <div class="footer-links">
+      <a href="mailto:hello@mbrconvention.com">hello@mbrconvention.com</a>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
